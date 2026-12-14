@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stories, art, and culture from Kala Ka Katha.">
+  <meta name="theme-color" content="#faf7f0">
+  <title>Kala Ka Katha — Stories in Colour</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.24.7/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel" data-presets="react">
+    function App() {
+      return (
+        <div className="bg-stone-50 text-stone-900 antialiased">
+          <header className="border-b border-stone-200 bg-stone-50/95">
+            <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+              <a href="#home" className="text-xl font-black tracking-tight text-stone-900">
+                <span className="font-serif font-semibold italic">kala</span><span className="text-orange-700">.</span>
+              </a>
+              <nav aria-label="Main navigation" className="flex items-center gap-6 text-sm font-medium text-stone-600">
+                <a className="transition hover:text-orange-700" href="stories.html">Stories</a>
+              </nav>
+            </div>
+          </header>
+
+          <main id="home">
+            <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
+              <div>
+                <p className="mb-5 text-xs font-bold uppercase tracking-[0.25em] text-orange-800">Art • Culture • Stories</p>
+                <h1 className="max-w-xl text-5xl font-black leading-[1.05] tracking-tight sm:text-6xl">
+                  Every art has a <span className="text-orange-700">katha.</span>
+                </h1>
+                <p className="mt-6 max-w-lg text-lg leading-8 text-stone-600">
+                  A little corner for the colours, craft, and stories that make our culture feel like home.
+                </p>
+                <a href="stories.html" className="mt-8 inline-flex items-center gap-2 rounded-full bg-orange-700 px-6 py-3 font-semibold text-white shadow-lg shadow-orange-900/10 transition hover:-translate-y-0.5 hover:bg-orange-800">
+                  Explore the stories <span aria-hidden="true">→</span>
+                </a>
+              </div>
+              <div className="relative mx-auto w-full max-w-md">
+                <div className="absolute -left-5 -top-5 h-28 w-28 rounded-full bg-amber-300"></div>
+                <div className="absolute -bottom-5 -right-4 h-24 w-24 rounded-full bg-rose-300"></div>
+                <div className="relative flex min-h-80 flex-col justify-between overflow-hidden rounded-[2rem] bg-gradient-to-br from-orange-700 via-rose-700 to-violet-900 p-8 text-white shadow-2xl">
+                  <span className="text-sm font-semibold uppercase tracking-[0.2em] text-white/75">A living canvas</span>
+                  <div>
+                    <p className="text-6xl" aria-hidden="true">✺</p>
+                    <p className="mt-4 text-3xl font-bold leading-tight">Rooted in tradition.<br />Made for today.</p>
+                  </div>
+                  <span className="self-end text-sm text-white/75">Kala Ka Katha · Est. with love</span>
+                </div>
+              </div>
+            </section> 
+
+          </main>
+        </div>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+  </script>
+</body>
+</html>
